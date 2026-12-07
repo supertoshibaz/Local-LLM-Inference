@@ -1,7 +1,7 @@
-# Мой сетап
-3080ti m 16gb
-32gb ddr5 4800mhz
-i9-12900HX
+# Мой сетап\
+3080ti m 16gb\
+32gb ddr5 4800mhz\
+i9-12900HX\
 
 ### llama.cpp
 
